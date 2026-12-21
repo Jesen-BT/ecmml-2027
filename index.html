@@ -73,70 +73,87 @@
         <h2 id="scope-label">About the session</h2>
       </div>
       <div class="copy">
-        <p class="lead">Which features should a model keep when it combines images, text and sound? When a sensor fails, how should the model adapt?</p>
-        <p>These questions involve choices about what to measure, where to fuse information and how to balance accuracy against computational cost. Evolutionary algorithms can search across these choices, even when the decisions are discrete or the objectives compete.</p>
-        <p>At the <a href="https://ieeecec.org/2027">IEEE Congress on Evolutionary Computation</a> in Edinburgh, ECMML brings together researchers working on evolutionary computation and multimodal machine learning. We invite original papers on theory, algorithms, systems and applications that connect the two fields.</p>
+        <p class="lead">Multimodal machine learning (MML) seeks to build models that can process, integrate, and reason over heterogeneous data sources—such as text, images, audio, video, sensor signals, and structured knowledge.</p>
+        <p>Unlike traditional single-modal learning, MML must address challenges of representation, alignment, fusion, translation, and co-learning across modalities. These challenges give rise to highly non-convex, non-differentiable, and often multi-objective optimisation problems, where classical gradient-based methods may struggle.</p>
+        <p>Evolutionary computation (EC) offers a powerful alternative and complement. Its population-based, derivative-free nature makes it well-suited to navigating complex multimodal search spaces, maintaining diversity, and discovering multiple trade-off solutions. Over the past decade, the intersection of EC and MML has grown rapidly. EC techniques have been successfully applied to multimodal feature selection, fusion architecture design, cross-modal alignment, and the optimisation of multimodal objectives such as contrastive, alignment, and reconstruction losses.</p>
+        <p>Recent advances have further deepened this synergy. Evolutionary neural architecture search has been extended to multimodal transformers and cross-modal attention mechanisms. Evolutionary multitasking and transfer learning enable knowledge sharing across related modalities and tasks. Quality-diversity algorithms provide new ways to generate diverse multimodal representations and robust fusion strategies. Surrogate-assisted and surrogate-free evolutionary algorithms improve scalability in high-dimensional multimodal search spaces. Meanwhile, the integration of EC with large language models (LLMs) and generative AI has opened new avenues for evolutionary prompt engineering, multimodal data synthesis, and LLM-assisted evolutionary optimisation.</p>
+        <p>We welcome high-quality submissions on theoretical foundations, novel algorithms, practical systems, and real-world applications.</p>
       </div>
     </section>
 
     <section class="frame split topics" id="topics" aria-labelledby="topics-label">
       <div>
         <p class="eyebrow">Research scope</p>
-        <h2 id="topics-label">Topics of interest</h2>
-        <p class="aside">We welcome contributions across these areas and related topics.</p>
+        <h2 id="topics-label">Topics of Interest</h2>
+        <p class="aside">This special session covers all aspects of evolutionary computation with multimodal machine learning. Topics include, but are not limited to:</p>
       </div>
       <div class="topic-list">
         <details open>
-          <summary><span>01</span>Multimodal representation and fusion</summary>
+          <summary><span>01</span>Multimodal Representation and Fusion:</summary>
           <ul>
-            <li>Feature selection and weighting across modalities</li>
-            <li>Evolutionary design of fusion architectures and strategies</li>
-            <li>Joint and coordinated representations for multi-view and multi-source learning</li>
-            <li>Cross-modal alignment and translation, including the optimisation of contrastive and alignment losses</li>
-            <li>Learning with missing modalities or incomplete data</li>
+            <li>Evolutionary feature selection and weighting for multimodal data</li>
+            <li>Evolutionary optimisation of fusion architectures and strategies</li>
+            <li>Evolutionary learning of joint and coordinated multimodal representations</li>
+            <li>Evolutionary approaches to cross-modal alignment and translation</li>
+            <li>Evolutionary optimisation of contrastive and alignment objectives</li>
+            <li>Evolutionary multi-view and multi-source learning</li>
+            <li>Evolutionary approaches to missing-modality and incomplete-data problems</li>
           </ul>
         </details>
         <details>
-          <summary><span>02</span>Architecture and model design</summary>
+          <summary><span>02</span>Multimodal Architecture and Model Design:</summary>
           <ul>
             <li>Evolutionary neural architecture search for multimodal networks</li>
-            <li>Cross-modal attention mechanisms, transformers and vision–language models</li>
-            <li>Multi-objective optimisation of model accuracy, latency and resource use</li>
-            <li>Model compression and acceleration for multimodal systems</li>
+            <li>Evolutionary design of cross-modal attention and transformer models</li>
+            <li>Evolutionary optimisation of vision-language models</li>
+            <li>Evolutionary multi-objective trade-offs in multimodal model design</li>
+            <li>Evolutionary model compression and acceleration for multimodal systems</li>
             <li>Evolutionary AutoML for multimodal pipelines</li>
           </ul>
         </details>
         <details>
-          <summary><span>03</span>Multimodal learning paradigms</summary>
+          <summary><span>03</span>Multimodal Learning Paradigms:</summary>
           <ul>
             <li>Evolutionary multitasking and transfer learning across modalities</li>
-            <li>Meta-learning, few-shot learning and reinforcement learning</li>
-            <li>Generative modelling and multimodal data synthesis</li>
-            <li>Evolutionary prompt design and optimisation with large language models</li>
-            <li>Quality-diversity methods for representation learning and surrogate-assisted search for multimodal models</li>
+            <li>Evolutionary meta-learning and few-shot learning for multimodal tasks</li>
+            <li>Evolutionary reinforcement learning in multimodal environments</li>
+            <li>Evolutionary generative modelling and data synthesis for multimodal data</li>
+            <li>Evolutionary prompt engineering and LLM-assisted multimodal optimisation</li>
+            <li>Quality-diversity algorithms for multimodal representation learning</li>
+            <li>Surrogate-assisted evolutionary algorithms for multimodal optimisation</li>
           </ul>
         </details>
         <details>
-          <summary><span>04</span>Applications</summary>
+          <summary><span>04</span>Applications:</summary>
           <ul>
-            <li>Image captioning, visual question answering and text-to-image generation</li>
-            <li>Audio-visual speech and emotion recognition, and video understanding</li>
-            <li>Medical imaging, genomics and clinical decision support</li>
-            <li>Human–robot interaction, remote sensing and multi-sensor fusion</li>
-            <li>Cross-modal retrieval and recommendation, multimodal biometrics and security</li>
-            <li>Edge AI and multimodal systems with limited computing resources</li>
+            <li>Vision-language tasks (e.g., image captioning, visual question answering, text-to-image generation)</li>
+            <li>Audio-visual learning (e.g., speech recognition, emotion recognition, video understanding)</li>
+            <li>Medical and biomedical multimodal analysis (e.g., imaging-genomics, clinical decision support)</li>
+            <li>Human–robot interaction and multimodal sensing</li>
+            <li>Remote sensing and multi-sensor fusion</li>
+            <li>Cross-modal retrieval and recommendation</li>
+            <li>Multimodal biometrics and security</li>
+            <li>Edge AI and resource-constrained multimodal applications</li>
           </ul>
         </details>
         <details>
-          <summary><span>05</span>Evolutionary methods</summary>
+          <summary><span>05</span>EC Paradigms of Interest Include:</summary>
           <ul>
-            <li>Genetic algorithms, genetic programming, evolution strategies, evolutionary programming and differential evolution</li>
-            <li>Particle swarm optimisation and ant colony optimisation</li>
-            <li>Multi-objective evolution, transfer learning and evolutionary multitasking</li>
-            <li>Neuroevolution, surrogate-assisted optimisation and quality-diversity algorithms</li>
-            <li>Hybrid approaches combining evolution with fuzzy systems, reinforcement learning, ensembles or deep learning</li>
+            <li>Genetic algorithms</li>
+            <li>Genetic programming</li>
+            <li>Evolutionary strategies</li>
+            <li>Evolutionary programming</li>
+            <li>Particle swarm optimisation</li>
+            <li>Ant colony optimisation</li>
+            <li>Differential evolution</li>
+            <li>Evolutionary multi-objective algorithms</li>
+            <li>Evolutionary transfer learning</li>
+            <li>Neuroevolution and surrogate-assisted evolutionary algorithms</li>
+            <li>Quality-diversity algorithms</li>
+            <li>Evolutionary multitasking</li>
           </ul>
         </details>
+        <p style="margin-top: 1.25em; color: var(--body)">We also welcome studies that integrate EC with other computational intelligence and machine learning techniques—such as fuzzy systems, reinforcement learning, ensemble learning, and deep learning—for multimodal machine learning tasks.</p>
       </div>
     </section>
 
